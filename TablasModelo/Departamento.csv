@@ -1,0 +1,514 @@
+id,Nombre,Provincia
+10112,Valle Viejo,Catamarca
+38112,Yavi,Jujuy
+46126,Sanagasta,La Rioja
+86189,Silípica,Santiago del Estero
+10105,Tinogasta,Catamarca
+58105,Picunches,Neuquén
+74056,Juan Martín de Pueyrredón,San Luis
+94007,Río Grande,Tierra del Fuego
+18161,San Roque,Corrientes
+78028,Lago Argentino,Santa Cruz
+26077,Rawson,Chubut
+62063,Pichi Mahuida,Río Negro
+10077,Paclín,Catamarca
+54077,Libertador General San Martín,Misiones
+90077,Río Chico,Tucumán
+58063,Loncopué,Neuquén
+86133,Pellegrini,Santiago del Estero
+18112,Monte Caseros,Corrientes
+42091,Limay Mahuida,La Pampa
+58042,Chos Malal,Neuquén
+26028,Florentino Ameghino,Chubut
+66077,La Caldera,Salta
+86098,Juan Felipe Ibarra,Santiago del Estero
+10007,Ambato,Catamarca
+18070,Goya,Corrientes
+70028,Capital,San Juan
+86056,Copo,Santiago del Estero
+06700,Saavedra,Buenos Aires
+06343,General Paz,Buenos Aires
+06308,General Guido,Buenos Aires
+06154,Carlos Tejedor,Buenos Aires
+14182,Unión,Córdoba
+94014,Ushuaia,Tierra del Fuego
+06875,Villarino,Buenos Aires
+26098,Tehuelches,Chubut
+30098,Uruguay,Entre Ríos
+58098,Picún Leufú,Neuquén
+34042,Pilagás,Formosa
+82112,San Justo,Santa Fe
+06854,25 de Mayo,Buenos Aires
+50098,San Martín,Mendoza
+66133,Rivadavia,Salta
+70105,Sarmiento,San Juan
+78021,Güer Aike,Santa Cruz
+38077,Santa Catalina,Jujuy
+78014,Deseado,Santa Cruz
+82098,San Javier,Santa Fe
+38063,San Pedro,Jujuy
+70084,Rivadavia,San Juan
+34007,Bermejo,Formosa
+06819,Tornquist,Buenos Aires
+30049,Gualeguay,Entre Ríos
+42077,Hucal,La Pampa
+46049,Famatina,La Rioja
+50049,Las Heras,Mendoza
+62014,Avellaneda,Río Negro
+66070,Iruya,Salta
+86091,Jiménez,Santiago del Estero
+46021,Castro Barros,La Rioja
+22056,General Donovan,Chaco
+14070,Minas,Córdoba
+70021,Calingasta,San Juan
+90007,Burruyacú,Tucumán
+86063,Choya,Santiago del Estero
+18035,Curuzú Cuatiá,Corrientes
+66014,Cachi,Salta
+66007,Anta,Salta
+06651,Puan,Buenos Aires
+06630,Pila,Buenos Aires
+06455,Las Flores,Buenos Aires
+06420,La Costa,Buenos Aires
+06277,Florentino Ameghino,Buenos Aires
+06175,Colón,Buenos Aires
+54119,25 de Mayo,Misiones
+62091,25 de Mayo,Río Negro
+30105,Victoria,Entre Ríos
+78042,Magallanes,Santa Cruz
+46105,Independencia,La Rioja
+50105,San Rafael,Mendoza
+58091,Pehuenches,Neuquén
+62070,Pilcaniyeu,Río Negro
+70112,Ullum,San Juan
+58084,Ñorquín,Neuquén
+06847,Tres Lomas,Buenos Aires
+22126,1º de Mayo,Chaco
+66119,Molinos,Salta
+86147,Río Hondo,Santiago del Estero
+18126,Saladas,Corrientes
+46077,General Lamadrid,La Rioja
+62042,General Roca,Río Negro
+82084,Rosario,Santa Fe
+22105,9 de Julio,Chaco
+82056,Iriondo,Santa Fe
+26021,Escalante,Chubut
+38021,Dr. Manuel Belgrano,Jujuy
+38014,El Carmen,Jujuy
+14077,Pocho,Córdoba
+38007,Cochinoca,Jujuy
+86084,Guasayán,Santiago del Estero
+14063,Marcos Juárez,Córdoba
+06760,San Miguel,Buenos Aires
+06756,San Isidro,Buenos Aires
+22039,2 de Abril,Chaco
+18014,Berón de Astrada,Corrientes
+06581,Necochea,Buenos Aires
+06532,Mercedes,Buenos Aires
+06483,Lobos,Buenos Aires
+06427,La Matanza,Buenos Aires
+06408,Hurlingham,Buenos Aires
+06056,Bahía Blanca,Buenos Aires
+06007,Adolfo Alsina,Buenos Aires
+78049,Río Chico,Santa Cruz
+26091,Sarmiento,Chubut
+62077,San Antonio,Río Negro
+70119,Valle Fértil,San Juan
+90091,Simoca,Tucumán
+14147,Santa María,Córdoba
+86154,Rivadavia,Santiago del Estero
+34014,Formosa,Formosa
+62035,El Cuy,Río Negro
+22091,Maipú,Chaco
+70056,Jáchal,San Juan
+54035,Concepción,Misiones
+26014,Cushamen,Chubut
+58014,Añelo,Neuquén
+70035,Caucete,San Juan
+90021,Chicligasta,Tucumán
+22063,General Güemes,Chaco
+50014,General Alvear,Mendoza
+18056,General Alvear,Corrientes
+86021,Atamisqui,Santiago del Estero
+06351,General Pinto,Buenos Aires
+06231,Daireaux,Buenos Aires
+06882,Zárate,Buenos Aires
+62084,Valcheta,Río Negro
+62056,Ñorquinco,Río Negro
+74028,Chacabuco,San Luis
+06826,Trenque Lauquen,Buenos Aires
+18119,Paso de los Libres,Corrientes
+58056,Lácar,Neuquén
+66105,Los Andes,Salta
+50063,Luján de Cuyo,Mendoza
+54049,General Manuel Belgrano,Misiones
+86119,Moreno,Santiago del Estero
+10035,Belén,Catamarca
+22084,Libertador General San Martín,Chaco
+82049,General Obligado,Santa Fe
+22077,Libertad,Chaco
+42063,Chical Co,La Pampa
+82042,General López,Santa Fe
+30021,Diamante,Entre Ríos
+50028,Guaymallén,Mendoza
+22049,General Belgrano,Chaco
+42035,Conhelo,La Pampa
+46007,Arauco,La Rioja
+50007,Capital,Mendoza
+82014,Caseros,Santa Fe
+22043,Fray Justo Santa María de Oro,Chaco
+06735,San Antonio de Areco,Buenos Aires
+14028,Cruz del Eje,Córdoba
+06672,Rauch,Buenos Aires
+06434,Lanús,Buenos Aires
+06410,Ituzaingó,Buenos Aires
+06385,General Viamonte,Buenos Aires
+06218,Chascomús,Buenos Aires
+06182,Coronel de Marina Leonardo Rosales,Buenos Aires
+06119,Brandsen,Buenos Aires
+06042,Ayacucho,Buenos Aires
+26105,Telsen,Chubut
+50126,Tupungato,Mendoza
+18168,Santo Tomé,Corrientes
+78035,Lago Buenos Aires,Santa Cruz
+18147,San Martín,Corrientes
+46098,Vinchina,La Rioja
+86161,Robles,Santiago del Estero
+66126,Orán,Salta
+30077,Nogoyá,Entre Ríos
+34021,Laishi,Formosa
+42112,Puelén,La Pampa
+70091,San Martín,San Juan
+78007,Corpen Aike,Santa Cruz
+22119,Presidencia de la Plaza,Chaco
+22112,O'Higgins,Chaco
+14091,Punilla,Córdoba
+10014,Ancasti,Catamarca
+46028,General Felipe Varela,La Rioja
+18021,Capital,Corrientes
+06693,Roque Pérez,Buenos Aires
+06638,Pilar,Buenos Aires
+06441,La Plata,Buenos Aires
+06406,Hipólito Yrigoyen,Buenos Aires
+06203,Coronel Suárez,Buenos Aires
+06134,Cañuelas,Buenos Aires
+06112,Bragado,Buenos Aires
+06077,Arrecifes,Buenos Aires
+90112,Trancas,Tucumán
+10098,Santa Rosa,Catamarca
+14168,Totoral,Córdoba
+86175,San Martín,Santiago del Estero
+54098,San Ignacio,Misiones
+18133,San Cosme,Corrientes
+30056,Gualeguaychú,Entre Ríos
+38049,Rinconada,Jujuy
+46063,General Belgrano,La Rioja
+14084,Presidente Roque Sáenz Peña,Córdoba
+50021,Godoy Cruz,Mendoza
+70014,Angaco,San Juan
+82007,Belgrano,Santa Fe
+66028,Capital,Salta
+06749,San Fernando,Buenos Aires
+22036,12 de Octubre,Chaco
+06655,Punta Indio,Buenos Aires
+06609,Pehuajó,Buenos Aires
+06602,Patagones,Buenos Aires
+06568,Morón,Buenos Aires
+06553,Monte Hermoso,Buenos Aires
+06260,Esteban Echeverría,Buenos Aires
+30113,Villaguay,Entre Ríos
+82133,Vera,Santa Fe
+90119,Yerba Buena,Tucumán
+34056,Pirané,Formosa
+22154,Sargento Cabral,Chaco
+14161,Tercero Arriba,Córdoba
+18154,San Miguel,Corrientes
+14154,Sobremonte,Córdoba
+22133,Quitilipi,Chaco
+34028,Matacos,Formosa
+26056,Languiñeo,Chubut
+42098,Loventué,La Pampa
+46070,General Juan Facundo Quiroga,La Rioja
+10049,Capital,Catamarca
+10042,Capayán,Catamarca
+38042,Palpalá,Jujuy
+42084,Lihuel Calel,La Pampa
+14105,Río Primero,Córdoba
+42070,Guatraché,La Pampa
+50042,La Paz,Mendoza
+58028,Collón Curá,Neuquén
+30028,Federación,Entre Ríos
+42042,Curacó,La Pampa
+46014,Capital,La Rioja
+06742,San Cayetano,Buenos Aires
+14021,Colón,Córdoba
+86028,Avellaneda,Santiago del Estero
+14007,Calamuchita,Córdoba
+06648,Presidente Perón,Buenos Aires
+06588,9 de Julio,Buenos Aires
+06539,Merlo,Buenos Aires
+06515,Malvinas Argentinas,Buenos Aires
+06476,Lobería,Buenos Aires
+06399,Guaminí,Buenos Aires
+06364,General Rodríguez,Buenos Aires
+06336,General Lavalle,Buenos Aires
+06245,Ensenada,Buenos Aires
+06168,Castelli,Buenos Aires
+06028,Almirante Brown,Buenos Aires
+66161,Santa Victoria,Salta
+70133,Zonda,San Juan
+34049,Pilcomayo,Formosa
+26084,Río Senguer,Chubut
+30091,Tala,Entre Ríos
+74042,Gobernador Dupuy,San Luis
+10084,Pomán,Catamarca
+74035,General Pedernera,San Luis
+54084,Montecarlo,Misiones
+90084,Capital,Tucumán
+14140,San Justo,Córdoba
+38070,Santa Bárbara,Jujuy
+14126,San Alberto,Córdoba
+54063,Iguazú,Misiones
+82077,9 de Julio,Santa Fe
+66098,La Viña,Salta
+86126,Ojo de Agua,Santiago del Estero
+90056,Leales,Tucumán
+22098,Mayor Luis J. Fontana,Chaco
+26035,Futaleufú,Chubut
+90049,La Cocha,Tucumán
+58035,Confluencia,Neuquén
+22070,Independencia,Chaco
+26007,Biedma,Chubut
+18077,Itatí,Corrientes
+58007,Aluminé,Neuquén
+54007,Apóstoles,Misiones
+82021,Castellanos,Santa Fe
+42021,Capital,La Pampa
+86042,Belgrano,Santiago del Estero
+06301,General Belgrano,Buenos Aires
+06266,Exaltación de la Cruz,Buenos Aires
+06035,Avellaneda,Buenos Aires
+22161,Tapenagá,Chaco
+70126,25 de Mayo,San Juan
+90105,Tafí Viejo,Tucumán
+26070,Paso de Indios,Chubut
+18140,San Luis del Palmar,Corrientes
+50084,Rivadavia,Mendoza
+82091,San Cristóbal,Santa Fe
+30070,La Paz,Entre Ríos
+50077,Malargüe,Mendoza
+66112,Metán,Salta
+10056,El Alto,Catamarca
+26049,Gastre,Chubut
+30063,Islas del Ibicuy,Entre Ríos
+26042,Gaiman,Chubut
+58049,Huiliches,Neuquén
+70070,Pocito,San Juan
+18091,Lavalle,Corrientes
+62007,Adolfo Alsina,Río Negro
+70049,Iglesia,San Juan
+42049,Chalileo,La Pampa
+54014,Cainguás,Misiones
+66056,General José de San Martín,Salta
+90014,Cruz Alta,Tucumán
+18063,General Paz,Corrientes
+30008,Colón,Entre Ríos
+14056,Juárez Celman,Córdoba
+18049,Esquina,Corrientes
+42028,Catriló,La Pampa
+42014,Caleu Caleu,La Pampa
+86049,Capital,Santiago del Estero
+06490,Lomas de Zamora,Buenos Aires
+06448,Laprida,Buenos Aires
+06413,Junín,Buenos Aires
+06294,General Arenales,Buenos Aires
+06287,General Alvear,Buenos Aires
+06224,Chivilcoy,Buenos Aires
+06126,Campana,Buenos Aires
+06063,Balcarce,Buenos Aires
+06021,Alberti,Buenos Aires
+22168,25 de Mayo,Chaco
+02000,Ciudad Autónoma de Buenos Aires,Ciudad Autónoma de Buenos Aires
+06868,Villa Gesell,Buenos Aires
+66147,Rosario de Lerma,Salta
+42133,Realicó,La Pampa
+66140,Rosario de la Frontera,Salta
+22140,San Fernando,Chaco
+34035,Patiño,Formosa
+70098,Santa Lucía,San Juan
+86140,Quebrachos,Santiago del Estero
+90070,Monteros,Tucumán
+82070,Las Colonias,Santa Fe
+82063,La Capital,Santa Fe
+66084,La Candelaria,Salta
+06798,Tapalqué,Buenos Aires
+30035,Federal,Entre Ríos
+38028,Humahuaca,Jujuy
+06770,San Pedro,Buenos Aires
+66035,Cerrillos,Salta
+86035,Banda,Santiago del Estero
+14014,Capital,Córdoba
+06658,Quilmes,Buenos Aires
+06616,Pellegrini,Buenos Aires
+06595,Olavarría,Buenos Aires
+06547,Monte,Buenos Aires
+06371,General San Martín,Buenos Aires
+06098,Berisso,Buenos Aires
+06070,Baradero,Buenos Aires
+06014,Adolfo Gonzales Chaves,Buenos Aires
+58112,Zapala,Neuquén
+42147,Trenel,La Pampa
+46112,Rosario Vera Peñaloza,La Rioja
+94011,Tolhuin,Tierra del Fuego
+06861,Vicente López,Buenos Aires
+22147,San Lorenzo,Chaco
+90098,Tafí del Valle,Tucumán
+74021,Coronel Pringles,San Luis
+10063,Fray Mamerto Esquiú,Catamarca
+42105,Maracó,La Pampa
+14112,Río Seco,Córdoba
+18105,Mercedes,Corrientes
+62021,Bariloche,Río Negro
+06805,Tigre,Buenos Aires
+86112,Mitre,Santiago del Estero
+90042,Juan Bautista Alberdi,Tucumán
+86105,Loreto,Santiago del Estero
+06791,Tandil,Buenos Aires
+66049,General Güemes,Salta
+66021,Cafayate,Salta
+42007,Atreucó,La Pampa
+22007,Almirante Brown,Chaco
+06679,Rivadavia,Buenos Aires
+06560,Moreno,Buenos Aires
+06469,Lincoln,Buenos Aires
+06357,General Pueyrredón,Buenos Aires
+06274,Florencio Varela,Buenos Aires
+06091,Berazategui,Buenos Aires
+06084,Benito Juárez,Buenos Aires
+38098,Tumbaya,Jujuy
+42140,Toay,La Pampa
+74049,Junín,San Luis
+54091,Oberá,Misiones
+46091,General San Martín,La Rioja
+58077,Minas,Neuquén
+58070,Los Lagos,Neuquén
+54070,Leandro N. Alem,Misiones
+50070,Maipú,Mendoza
+14119,Río Segundo,Córdoba
+62028,Conesa,Río Negro
+46056,Ángel Vicente Peñaloza,La Rioja
+50056,Lavalle,Mendoza
+18098,Mburucuyá,Corrientes
+30042,Feliciano,Entre Ríos
+10021,Andalgalá,Catamarca
+06784,Suipacha,Buenos Aires
+66063,Guachipas,Salta
+86077,General Taboada,Santiago del Estero
+86070,Figueroa,Santiago del Estero
+14042,General San Martín,Córdoba
+18028,Concepción,Corrientes
+86007,Aguirre,Santiago del Estero
+06686,Rojas,Buenos Aires
+06623,Pergamino,Buenos Aires
+06518,Mar Chiquita,Buenos Aires
+06392,General Villegas,Buenos Aires
+06329,General Las Heras,Buenos Aires
+06322,General La Madrid,Buenos Aires
+06315,General Juan Madariaga,Buenos Aires
+06280,General Alvarado,Buenos Aires
+06270,Ezeiza,Buenos Aires
+06161,Carmen de Areco,Buenos Aires
+34063,Ramón Lista,Formosa
+14175,Tulumba,Córdoba
+54112,San Pedro,Misiones
+82126,San Martín,Santa Fe
+86168,Salavina,Santiago del Estero
+42126,Rancul,La Pampa
+06840,Tres de Febrero,Buenos Aires
+26063,Mártires,Chubut
+46084,General Ortiz de Ocampo,La Rioja
+74007,Ayacucho,San Luis
+38035,Ledesma,Jujuy
+14098,Río Cuarto,Córdoba
+46035,Chamical,La Rioja
+50035,Junín,Mendoza
+70042,Chimbas,San Juan
+82035,Garay,Santa Fe
+30015,Concordia,Entre Ríos
+82028,Constitución,Santa Fe
+66042,Chicoana,Salta
+70007,Albardón,San Juan
+14049,Ischilín,Córdoba
+22028,Chacabuco,Chaco
+22014,Bermejo,Chaco
+06721,Salliqueló,Buenos Aires
+06714,Salto,Buenos Aires
+86014,Alberdi,Santiago del Estero
+06707,Saladillo,Buenos Aires
+06525,Marcos Paz,Buenos Aires
+06189,Coronel Dorrego,Buenos Aires
+06147,Carlos Casares,Buenos Aires
+06140,Capitán Sarmiento,Buenos Aires
+06049,Azul,Buenos Aires
+74063,Libertador General San Martín,San Luis
+46119,San Blas de Los Sauces,La Rioja
+66154,San Carlos,Salta
+50112,Santa Rosa,Mendoza
+38094,Tilcara,Jujuy
+30088,San Salvador,Entre Ríos
+38084,Susques,Jujuy
+82105,San Jerónimo,Santa Fe
+30084,Paraná,Entre Ríos
+10070,La Paz,Catamarca
+06833,Tres Arroyos,Buenos Aires
+54042,Eldorado,Misiones
+10028,Antofagasta de la Sierra,Catamarca
+18084,Ituzaingó,Corrientes
+58021,Catán Lil,Neuquén
+90028,Famaillá,Tucumán
+54021,Candelaria,Misiones
+06763,San Nicolás,Buenos Aires
+14035,General Roca,Córdoba
+06728,San Andrés de Giles,Buenos Aires
+06665,Ramallo,Buenos Aires
+06466,Lezama,Buenos Aires
+06210,Chacabuco,Buenos Aires
+06196,Coronel Pringles,Buenos Aires
+18175,Sauce,Corrientes
+42154,Utracán,La Pampa
+38105,Valle Grande,Jujuy
+50119,Tunuyán,Mendoza
+86182,Sarmiento,Santiago del Estero
+54105,San Javier,Misiones
+82119,San Lorenzo,Santa Fe
+10091,Santa María,Catamarca
+42119,Quemú Quemú,La Pampa
+50091,San Carlos,Mendoza
+62049,9 de Julio,Río Negro
+14133,San Javier,Córdoba
+74014,Belgrano,San Luis
+38056,San Antonio,Jujuy
+70077,Rawson,San Juan
+90063,Lules,Tucumán
+54056,Guaraní,Misiones
+06812,Tordillo,Buenos Aires
+66091,La Poma,Salta
+70063,9 de Julio,San Juan
+46042,Chilecito,La Rioja
+90035,Graneros,Tucumán
+54028,Capital,Misiones
+42056,Chapaleufú,La Pampa
+06778,San Vicente,Buenos Aires
+18042,Empedrado,Corrientes
+22021,Comandante Fernández,Chaco
+18007,Bella Vista,Corrientes
+06644,Pinamar,Buenos Aires
+06574,Navarro,Buenos Aires
+06511,Maipú,Buenos Aires
+06505,Magdalena,Buenos Aires
+06497,Luján,Buenos Aires
+06462,Leandro N. Alem,Buenos Aires
+06412,José C. Paz,Buenos Aires
+06252,Escobar,Buenos Aires
+06238,Dolores,Buenos Aires
+06105,Bolívar,Buenos Aires
