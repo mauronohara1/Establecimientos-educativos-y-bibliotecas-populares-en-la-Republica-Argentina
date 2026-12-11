@@ -1,0 +1,514 @@
+Provincia,Departamento,Cant_EE,Cant_BP,Poblacion
+Ciudad Autónoma de Buenos Aires,Ciudad Autónoma de Buenos Aires,1782,43,3095454.0
+Córdoba,Capital,1136,20,1498060.0
+Buenos Aires,La Matanza,977,15,1837168.0
+Santa Fe,Rosario,817,38,1337958.0
+Buenos Aires,La Plata,669,32,756074.0
+Buenos Aires,Lomas de Zamora,548,12,685644.0
+Buenos Aires,General Pueyrredón,535,6,660569.0
+Buenos Aires,Quilmes,464,9,631774.0
+Santa Fe,La Capital,463,21,568259.0
+Chaco,San Fernando,458,31,413764.0
+Entre Ríos,Paraná,439,11,388716.0
+Buenos Aires,Almirante Brown,417,11,583209.0
+Tucumán,Capital,400,10,587289.0
+Río Negro,General Roca,383,28,379627.0
+Buenos Aires,Moreno,369,16,575758.0
+Buenos Aires,Lanús,362,13,460081.0
+Chaco,General Güemes,361,1,68429.0
+Córdoba,San Justo,358,20,228951.0
+Buenos Aires,Merlo,357,4,581484.0
+Neuquén,Confluencia,346,39,467217.0
+Buenos Aires,Tigre,339,13,446291.0
+Córdoba,Río Cuarto,338,16,277979.0
+Formosa,Patiño,313,2,81600.0
+Misiones,Capital,308,7,391498.0
+Buenos Aires,Pilar,306,6,393614.0
+Buenos Aires,Avellaneda,301,15,366117.0
+Buenos Aires,General San Martín,298,14,444503.0
+Salta,Capital,297,26,624003.0
+Buenos Aires,Florencio Varela,295,10,488103.0
+Buenos Aires,Berazategui,288,6,358328.0
+Buenos Aires,Bahía Blanca,287,15,334505.0
+Buenos Aires,Morón,287,2,329517.0
+Santiago del Estero,Capital,282,24,328824.0
+Buenos Aires,San Isidro,276,7,295978.0
+Buenos Aires,Tres de Febrero,275,9,362319.0
+Corrientes,Capital,271,15,437446.0
+Buenos Aires,San Miguel,269,4,327650.0
+Santa Fe,General Obligado,266,14,197533.0
+Córdoba,Colón,259,11,294511.0
+Misiones,Oberá,259,3,120703.0
+Mendoza,San Rafael,252,14,213204.0
+Buenos Aires,Vicente López,252,6,280541.0
+Jujuy,Dr. Manuel Belgrano,249,6,319469.0
+Santa Fe,Castellanos,246,21,189464.0
+Formosa,Formosa,246,8,268572.0
+Misiones,Guaraní,241,2,77075.0
+Santa Fe,General López,239,20,200455.0
+Formosa,Pirané,234,3,72560.0
+Buenos Aires,Malvinas Argentinas,227,5,349401.0
+Buenos Aires,Escobar,218,2,256071.0
+Santiago del Estero,Banda,217,13,170401.0
+Buenos Aires,Esteban Echeverría,208,3,337880.0
+Córdoba,Unión,202,7,113635.0
+Córdoba,Punilla,201,12,219494.0
+Santa Fe,Las Colonias,200,16,114730.0
+Mendoza,Guaymallén,200,5,320871.0
+Misiones,Cainguás,194,3,59875.0
+La Rioja,Capital,185,6,210507.0
+Chubut,Escalante,184,7,214829.0
+Entre Ríos,Concordia,184,5,197603.0
+Santa Fe,San Cristóbal,182,11,72593.0
+Buenos Aires,Olavarría,180,11,122011.0
+San Luis,Juan Martín de Pueyrredón,180,10,260769.0
+Entre Ríos,Gualeguaychú,180,8,125176.0
+Mendoza,Capital,179,3,123715.0
+Córdoba,General San Martín,175,8,152397.0
+Buenos Aires,Tandil,174,14,144678.0
+Misiones,General Manuel Belgrano,174,2,45456.0
+Buenos Aires,José C. Paz,174,0,326527.0
+Formosa,Pilcomayo,172,8,94116.0
+San Juan,Capital,168,16,114849.0
+Buenos Aires,San Fernando,168,7,171099.0
+Buenos Aires,San Nicolás,167,2,166657.0
+Córdoba,Marcos Juárez,165,11,107286.0
+Chaco,Libertador General San Martín,164,6,65304.0
+Misiones,San Ignacio,164,2,63194.0
+Río Negro,Bariloche,163,8,161443.0
+Córdoba,Santa María,162,8,139012.0
+Córdoba,Río Segundo,161,6,113311.0
+Córdoba,Tercero Arriba,161,6,120207.0
+Corrientes,Goya,161,3,106223.0
+Chubut,Rawson,159,14,144420.0
+Entre Ríos,Uruguay,158,6,115516.0
+Tucumán,Cruz Alta,158,4,227688.0
+Salta,General José de San Martín,155,5,177448.0
+Buenos Aires,Pergamino,155,4,114988.0
+Misiones,Iguazú,150,3,99838.0
+Mendoza,Godoy Cruz,149,3,194557.0
+Chaco,Comandante Fernández,149,2,101086.0
+Buenos Aires,Luján,147,5,110111.0
+Córdoba,Cruz del Eje,145,1,64748.0
+Buenos Aires,Ezeiza,144,2,198620.0
+Mendoza,Maipú,143,3,218887.0
+Buenos Aires,Hurlingham,143,2,185361.0
+Santa Fe,Vera,141,7,55463.0
+Mendoza,Las Heras,141,6,233839.0
+Entre Ríos,La Paz,141,3,75271.0
+Buenos Aires,Ituzaingó,141,1,177983.0
+Misiones,Eldorado,138,1,91133.0
+Córdoba,Río Primero,136,3,58181.0
+La Pampa,Capital,135,8,118504.0
+Entre Ríos,Villaguay,135,3,55284.0
+Santa Fe,San Lorenzo,133,7,193786.0
+Buenos Aires,Necochea,132,5,101483.0
+Catamarca,Capital,132,3,186466.0
+Misiones,Leandro N. Alem,132,1,49391.0
+Buenos Aires,Zárate,131,1,131415.0
+Misiones,25 de Mayo,130,2,30877.0
+Buenos Aires,Junín,129,8,100964.0
+Catamarca,Belén,129,5,30353.0
+Mendoza,San Martín,129,4,139406.0
+Buenos Aires,Campana,129,1,107976.0
+Córdoba,Calamuchita,127,6,75462.0
+Misiones,San Pedro,127,1,34690.0
+Santa Fe,San Jerónimo,126,8,84617.0
+Entre Ríos,Nogoyá,126,4,42954.0
+Santiago del Estero,Río Hondo,126,4,66637.0
+Buenos Aires,Azul,126,3,75152.0
+Formosa,Bermejo,125,0,15600.0
+Salta,Rivadavia,124,1,38062.0
+Salta,Orán,119,4,159715.0
+San Luis,General Pedernera,116,10,148671.0
+Santa Cruz,Güer Aike,114,8,137309.0
+Córdoba,San Javier,114,5,62700.0
+Entre Ríos,Federación,113,4,78264.0
+Misiones,Libertador General San Martín,112,2,52166.0
+Buenos Aires,Mercedes,112,1,71002.0
+Santiago del Estero,Pellegrini,111,0,26193.0
+Buenos Aires,Chivilcoy,110,1,70554.0
+Formosa,Ramón Lista,109,0,17678.0
+San Juan,Rawson,108,8,136582.0
+Mendoza,Luján de Cuyo,108,6,171883.0
+Santa Cruz,Deseado,107,7,126266.0
+Córdoba,Juárez Celman,107,3,68317.0
+Santa Fe,Iriondo,105,12,73636.0
+Córdoba,San Alberto,105,2,42029.0
+Santiago del Estero,Copo,105,2,35653.0
+Buenos Aires,Trenque Lauquen,104,2,49128.0
+Buenos Aires,General Rodríguez,104,1,142315.0
+Santiago del Estero,Figueroa,104,0,20246.0
+Tucumán,Leales,103,3,66352.0
+Buenos Aires,25 de Mayo,103,1,35411.0
+Santiago del Estero,Moreno,103,0,40352.0
+Santa Fe,9 de Julio,102,3,30942.0
+Tucumán,Tafí Viejo,101,4,172877.0
+Buenos Aires,San Pedro,101,2,68353.0
+Buenos Aires,Tres Arroyos,100,10,61889.0
+Corrientes,Esquina,99,1,39168.0
+Río Negro,Adolfo Alsina,98,5,63845.0
+Catamarca,La Paz,98,2,26341.0
+Santa Fe,San Martín,97,12,67299.0
+Jujuy,San Pedro,97,6,88237.0
+Entre Ríos,Diamante,97,3,52312.0
+Buenos Aires,Cañuelas,97,2,70542.0
+Chaco,Almirante Brown,97,0,37794.0
+Buenos Aires,Lincoln,93,7,45191.0
+Buenos Aires,9 de Julio,92,2,52366.0
+Buenos Aires,Chacabuco,92,2,52409.0
+Santa Fe,Caseros,91,10,86261.0
+Santa Fe,Constitución,90,17,93000.0
+Jujuy,El Carmen,90,4,122259.0
+Chaco,Mayor Luis J. Fontana,89,3,59798.0
+Mendoza,Lavalle,89,3,47086.0
+Entre Ríos,Victoria,89,0,40301.0
+Buenos Aires,Coronel Suárez,88,3,41713.0
+Catamarca,Santa María,88,2,26822.0
+Santiago del Estero,Choya,88,2,43692.0
+Buenos Aires,Balcarce,88,1,48516.0
+Catamarca,Tinogasta,88,1,25254.0
+Salta,Anta,87,5,69442.0
+Corrientes,Santo Tomé,87,2,71922.0
+Tucumán,Burruyacú,87,0,45459.0
+Entre Ríos,Colón,86,6,74890.0
+Santa Fe,San Justo,86,6,46486.0
+Chaco,Quitilipi,86,3,32430.0
+Entre Ríos,Gualeguay,86,2,56796.0
+Buenos Aires,Bolívar,85,4,37194.0
+Buenos Aires,Pehuajó,85,4,44594.0
+Santiago del Estero,Loreto,85,1,24047.0
+Corrientes,Curuzú Cuatiá,84,2,51489.0
+Mendoza,General Alvear,83,3,52379.0
+Santiago del Estero,Avellaneda,83,3,25462.0
+Santiago del Estero,Alberdi,83,1,20104.0
+Buenos Aires,Chascomús,83,0,42191.0
+San Juan,Rivadavia,82,8,101334.0
+Formosa,Pilagás,82,0,19089.0
+Tierra del Fuego,Río Grande,81,7,98922.0
+Buenos Aires,Lobos,81,4,41418.0
+Buenos Aires,General Villegas,80,5,35055.0
+Santiago del Estero,Robles,80,4,53879.0
+Buenos Aires,San Vicente,80,2,97929.0
+Chaco,Maipú,80,0,26354.0
+Buenos Aires,Berisso,79,7,100685.0
+Chubut,Biedma,79,7,102806.0
+Entre Ríos,Federal,79,2,29436.0
+Tucumán,Chicligasta,79,1,92308.0
+Buenos Aires,Saladillo,78,1,35423.0
+Corrientes,Lavalle,78,1,40406.0
+Buenos Aires,Baradero,77,3,39223.0
+Santiago del Estero,General Taboada,77,3,46304.0
+Corrientes,Bella Vista,77,1,44369.0
+San Juan,Jáchal,76,1,25269.0
+Jujuy,Ledesma,75,4,94132.0
+Chubut,Futaleufú,75,2,49965.0
+Misiones,Apóstoles,75,1,50503.0
+Buenos Aires,Coronel de Marina Leonardo Rosales,74,4,65823.0
+Buenos Aires,Villarino,74,4,32552.0
+Buenos Aires,San Andrés de Giles,74,1,26399.0
+Santiago del Estero,Jiménez,74,1,18622.0
+Tucumán,Simoca,74,0,36946.0
+Buenos Aires,La Costa,73,6,100400.0
+San Luis,Ayacucho,73,3,23653.0
+Córdoba,Ischilín,72,2,36023.0
+Mendoza,San Carlos,71,5,39752.0
+Santiago del Estero,Juan Felipe Ibarra,71,1,20567.0
+Córdoba,General Roca,70,5,36064.0
+Tucumán,Monteros,70,5,77469.0
+Buenos Aires,Patagones,70,1,37499.0
+Córdoba,Presidente Roque Sáenz Peña,69,3,37551.0
+Buenos Aires,Ayacucho,69,1,21757.0
+Catamarca,Capayán,68,4,19471.0
+Misiones,Montecarlo,68,4,38620.0
+Entre Ríos,Tala,68,2,31091.0
+Corrientes,Mercedes,67,5,49807.0
+San Juan,Pocito,67,1,72879.0
+Corrientes,Monte Caseros,66,6,45602.0
+Corrientes,General Paz,66,3,17016.0
+La Rioja,Chilecito,66,3,58681.0
+Mendoza,Tunuyán,66,3,59972.0
+San Juan,Chimbas,66,2,103772.0
+Tucumán,Yerba Buena,66,1,102589.0
+La Pampa,Maracó,65,6,69067.0
+Mendoza,Rivadavia,65,2,63589.0
+Tierra del Fuego,Ushuaia,65,2,80009.0
+Buenos Aires,Las Flores,65,1,27136.0
+Tucumán,Lules,65,0,93464.0
+Santa Fe,San Javier,64,3,33180.0
+Buenos Aires,Marcos Paz,64,1,64761.0
+Corrientes,Ituzaingó,64,1,38767.0
+Chubut,Cushamen,63,7,28099.0
+Chaco,9 de Julio,63,4,30223.0
+Chaco,Bermejo,63,3,28060.0
+Mendoza,Junín,63,3,46472.0
+Formosa,Laishi,63,2,19275.0
+Chaco,25 de Mayo,63,1,32606.0
+Chaco,Chacabuco,62,3,34493.0
+Corrientes,Paso de los Libres,62,3,56778.0
+Buenos Aires,General Alvarado,62,2,45307.0
+Corrientes,Concepción,62,2,26270.0
+San Juan,Caucete,62,1,44017.0
+Santiago del Estero,Salavina,62,0,12775.0
+Buenos Aires,Lobería,61,2,18106.0
+Jujuy,Humahuaca,61,2,20877.0
+Córdoba,Río Seco,61,1,15275.0
+Córdoba,Tulumba,61,1,14092.0
+Buenos Aires,Brandsen,60,3,32350.0
+Buenos Aires,Navarro,60,2,19888.0
+Misiones,San Javier,60,2,23080.0
+Santiago del Estero,Ojo de Agua,60,2,15008.0
+Chaco,O'Higgins,60,1,21544.0
+Buenos Aires,Presidente Perón,60,0,101994.0
+Buenos Aires,Magdalena,59,1,22653.0
+Río Negro,Avellaneda,58,6,41160.0
+Corrientes,Saladas,58,1,29126.0
+Corrientes,San Luis del Palmar,58,1,21381.0
+San Juan,Sarmiento,58,1,27188.0
+Santiago del Estero,Quebrachos,58,1,12336.0
+Buenos Aires,Bragado,57,3,46227.0
+Buenos Aires,Carlos Casares,57,3,22905.0
+Buenos Aires,San Antonio de Areco,57,2,26695.0
+Buenos Aires,General Juan Madariaga,57,1,22566.0
+Buenos Aires,Mar Chiquita,57,1,32973.0
+Misiones,Candelaria,56,3,34945.0
+Buenos Aires,Salto,56,2,39257.0
+Catamarca,Andalgalá,56,1,19545.0
+Catamarca,El Alto,56,1,4375.0
+Córdoba,Totoral,56,0,22473.0
+San Luis,Junín,55,7,40289.0
+Chaco,12 de Octubre,55,1,23179.0
+La Rioja,Rosario Vera Peñaloza,55,0,15764.0
+Santiago del Estero,San Martín,55,0,11183.0
+Santa Fe,Belgrano,54,6,48544.0
+Buenos Aires,Ensenada,54,5,63978.0
+Jujuy,Yavi,54,2,25831.0
+Buenos Aires,Coronel Pringles,54,1,24110.0
+Corrientes,Empedrado,54,1,17948.0
+Salta,Santa Victoria,54,1,9411.0
+Buenos Aires,Exaltación de la Cruz,54,0,40036.0
+San Juan,25 de Mayo,54,0,20824.0
+Tucumán,Río Chico,53,2,64927.0
+Buenos Aires,Rojas,53,1,25619.0
+Mendoza,Malargüe,53,1,32596.0
+Formosa,Matacos,53,0,17017.0
+Buenos Aires,Adolfo Alsina,51,2,17344.0
+Buenos Aires,Rauch,50,2,16491.0
+San Luis,Libertador General San Martín,50,1,4691.0
+Chaco,Independencia,50,0,21948.0
+Buenos Aires,Ramallo,49,4,39648.0
+Jujuy,Cochinoca,49,3,14998.0
+Salta,Metán,49,2,48028.0
+Buenos Aires,Arrecifes,49,1,32077.0
+Buenos Aires,Roque Pérez,49,1,13901.0
+Neuquén,Zapala,48,2,45540.0
+Buenos Aires,General Alvear,48,1,10150.0
+Tucumán,Graneros,48,1,15539.0
+Buenos Aires,Coronel Dorrego,47,3,15795.0
+Chaco,Sargento Cabral,47,3,18696.0
+Corrientes,San Roque,47,2,22682.0
+Mendoza,Santa Rosa,47,2,19379.0
+Corrientes,San Cosme,47,1,19679.0
+Salta,Rosario de Lerma,47,1,50961.0
+Buenos Aires,Daireaux,47,0,18328.0
+Buenos Aires,Tornquist,46,4,14591.0
+Salta,Rosario de la Frontera,46,2,33750.0
+Buenos Aires,Carmen de Areco,46,1,17345.0
+Buenos Aires,Dolores,46,1,31405.0
+Buenos Aires,Rivadavia,46,1,19735.0
+Buenos Aires,General Paz,46,0,14141.0
+La Rioja,General San Martín,46,0,5017.0
+Jujuy,Palpalá,45,4,65522.0
+Buenos Aires,Puan,45,3,16391.0
+Salta,General Güemes,45,3,55746.0
+Buenos Aires,Carlos Tejedor,45,2,14007.0
+Buenos Aires,Monte,45,2,24616.0
+San Juan,Valle Fértil,45,2,8425.0
+San Luis,Belgrano,45,2,5575.0
+Chaco,San Lorenzo,45,1,16045.0
+Buenos Aires,Saavedra,44,3,21407.0
+Catamarca,Pomán,44,3,12219.0
+Catamarca,Santa Rosa,44,3,13317.0
+La Rioja,Chamical,44,1,15630.0
+Corrientes,San Martín,44,0,15164.0
+San Luis,Chacabuco,43,6,26522.0
+San Luis,Coronel Pringles,43,4,16044.0
+Tucumán,Famaillá,43,2,42669.0
+Buenos Aires,Colón,43,1,27406.0
+Mendoza,Tupungato,43,1,41168.0
+Tucumán,Trancas,43,1,23438.0
+Buenos Aires,Guaminí,42,5,11662.0
+Catamarca,Valle Viejo,42,4,33951.0
+Neuquén,Lácar,42,4,39567.0
+San Juan,Santa Lucía,42,4,62697.0
+Buenos Aires,General Viamonte,42,2,22530.0
+Buenos Aires,Tapalqué,42,1,10695.0
+Santiago del Estero,Atamisqui,42,1,14894.0
+Catamarca,Ancasti,42,0,3282.0
+La Rioja,General Ortiz de Ocampo,42,0,7347.0
+La Rioja,General Belgrano,41,2,7615.0
+Córdoba,Minas,41,0,4855.0
+Entre Ríos,Feliciano,41,0,16717.0
+Santiago del Estero,Guasayán,41,0,9251.0
+Entre Ríos,Islas del Ibicuy,40,1,13984.0
+Buenos Aires,Adolfo Gonzales Chaves,39,2,12847.0
+Chaco,General Donovan,39,2,15061.0
+Santa Fe,Garay,39,2,24853.0
+Tucumán,Tafí del Valle,39,2,22382.0
+Córdoba,Pocho,39,0,5070.0
+Buenos Aires,General Las Heras,38,1,17980.0
+Buenos Aires,General Belgrano,38,0,20674.0
+Río Negro,San Antonio,37,4,35473.0
+San Juan,Calingasta,37,2,10667.0
+Buenos Aires,General La Madrid,37,1,11535.0
+Buenos Aires,Villa Gesell,36,2,37325.0
+La Rioja,General Juan Facundo Quiroga,36,0,4013.0
+Catamarca,Paclín,35,2,4696.0
+Buenos Aires,Benito Juárez,35,1,21185.0
+Catamarca,Ambato,35,1,5087.0
+Chaco,Fray Justo Santa María de Oro,35,1,10643.0
+Buenos Aires,Leandro N. Alem,34,3,17153.0
+Buenos Aires,General Arenales,34,2,16231.0
+Buenos Aires,Pinamar,34,2,39224.0
+Río Negro,25 de Mayo,34,2,16555.0
+Corrientes,Sauce,34,1,10382.0
+La Rioja,Famatina,34,1,6984.0
+Tucumán,Juan Bautista Alberdi,34,1,34745.0
+Tucumán,La Cocha,34,1,21196.0
+Salta,Iruya,34,0,6116.0
+Entre Ríos,San Salvador,33,2,20786.0
+Buenos Aires,Laprida,33,1,11496.0
+Buenos Aires,Suipacha,33,1,11736.0
+San Juan,Albardón,33,1,31281.0
+La Pampa,Utracán,32,5,17686.0
+Neuquén,Pehuenches,32,2,29721.0
+Misiones,Concepción,32,1,10303.0
+Corrientes,San Miguel,32,0,12700.0
+Santiago del Estero,Silípica,32,0,9766.0
+La Pampa,Conhelo,31,5,15094.0
+Jujuy,Tilcara,31,1,14621.0
+Neuquén,Huiliches,31,1,20853.0
+La Pampa,Realicó,30,8,17356.0
+Buenos Aires,General Pinto,30,4,12842.0
+San Juan,Iglesia,30,2,8826.0
+Buenos Aires,Capitán Sarmiento,30,1,15882.0
+Buenos Aires,Punta Indio,30,1,12161.0
+San Juan,Angaco,30,0,10172.0
+San Juan,San Martín,29,3,15037.0
+Buenos Aires,Alberti,29,2,12906.0
+Jujuy,Santa Bárbara,29,2,20497.0
+Salta,Cerrillos,29,2,55713.0
+La Pampa,Rancul,28,6,11090.0
+Catamarca,Fray Mamerto Esquiú,28,4,14624.0
+La Rioja,Ángel Vicente Peñaloza,28,1,3184.0
+Salta,San Carlos,28,1,7779.0
+Chaco,Libertad,28,0,13775.0
+Buenos Aires,Castelli,27,1,9551.0
+Buenos Aires,Maipú,27,1,11253.0
+La Rioja,General Felipe Varela,27,1,11371.0
+Corrientes,Mburucuyá,27,0,11541.0
+Salta,Chicoana,27,0,24715.0
+La Pampa,Chapaleufú,26,5,12277.0
+Neuquén,Chos Malal,26,4,18289.0
+Chaco,Presidencia de la Plaza,26,1,13938.0
+La Rioja,Arauco,26,1,16251.0
+Buenos Aires,Pila,26,0,4615.0
+Santiago del Estero,Sarmiento,26,0,5034.0
+Neuquén,Minas,25,3,9267.0
+San Luis,Gobernador Dupuy,25,2,14334.0
+Buenos Aires,Florentino Ameghino,25,0,10759.0
+Chaco,1º de Mayo,25,0,14265.0
+Jujuy,Santa Catalina,25,0,2641.0
+Chaco,2 de Abril,24,1,8310.0
+Chubut,Gaiman,23,3,12505.0
+Corrientes,Itatí,23,0,11946.0
+Salta,Cachi,23,0,8928.0
+La Pampa,Atreucó,22,5,11053.0
+Neuquén,Aluminé,22,3,10173.0
+Chaco,General Belgrano,22,1,12807.0
+Chubut,Río Senguer,22,1,6347.0
+Corrientes,General Alvear,22,1,9051.0
+Río Negro,Pichi Mahuida,22,1,16493.0
+Santa Cruz,Lago Argentino,22,1,25384.0
+Santiago del Estero,Rivadavia,22,1,5314.0
+Santiago del Estero,Aguirre,22,0,8959.0
+Buenos Aires,San Cayetano,21,2,8918.0
+Jujuy,Tumbaya,21,2,5298.0
+Río Negro,Pilcaniyeu,21,2,9309.0
+Buenos Aires,General Guido,21,1,3157.0
+Neuquén,Los Lagos,21,1,15502.0
+Salta,Molinos,21,1,5808.0
+Córdoba,Sobremonte,21,0,4381.0
+Mendoza,La Paz,21,0,12018.0
+Buenos Aires,General Lavalle,20,1,4846.0
+Buenos Aires,Hipólito Yrigoyen,20,1,10581.0
+Neuquén,Añelo,20,1,18150.0
+Santiago del Estero,Belgrano,20,1,10809.0
+Buenos Aires,Lezama,20,0,6170.0
+Chaco,Tapenagá,20,0,4051.0
+La Pampa,Puelén,20,0,11636.0
+La Pampa,Loventué,19,3,9243.0
+Jujuy,Susques,19,2,3966.0
+Buenos Aires,Tres Lomas,19,1,9090.0
+Chubut,Sarmiento,19,1,14477.0
+Salta,Cafayate,19,1,17822.0
+Jujuy,Rinconada,19,0,1797.0
+La Pampa,Quemú Quemú,18,4,8404.0
+Neuquén,Ñorquín,18,2,5572.0
+Río Negro,El Cuy,18,2,6960.0
+Neuquén,Picunches,18,1,8471.0
+La Pampa,Guatraché,17,5,9397.0
+La Rioja,San Blas de Los Sauces,17,1,4306.0
+Río Negro,9 de Julio,17,0,3682.0
+Salta,La Caldera,16,2,12246.0
+Buenos Aires,Pellegrini,16,1,7112.0
+La Pampa,Toay,16,1,17927.0
+La Rioja,Castro Barros,15,4,5810.0
+Neuquén,Loncopué,15,1,7696.0
+Río Negro,Conesa,15,1,7398.0
+Buenos Aires,Salliqueló,15,0,9344.0
+Santa Cruz,Corpen Aike,15,0,15035.0
+La Pampa,Catriló,14,3,8225.0
+Río Negro,Valcheta,14,1,4300.0
+Salta,Los Andes,14,1,7182.0
+Jujuy,Valle Grande,14,0,2490.0
+La Rioja,Independencia,14,0,2399.0
+Santiago del Estero,Mitre,14,0,1440.0
+La Pampa,Hucal,13,4,7713.0
+Chubut,Tehuelches,13,2,5947.0
+Neuquén,Catán Lil,13,1,2641.0
+Salta,Guachipas,13,0,3491.0
+Salta,La Viña,13,0,8888.0
+La Pampa,Trenel,12,2,5637.0
+Río Negro,Ñorquinco,12,2,1452.0
+Buenos Aires,Monte Hermoso,12,1,8444.0
+Chubut,Languiñeo,12,1,2862.0
+San Juan,9 de Julio,12,1,12498.0
+Santa Cruz,Lago Buenos Aires,12,1,12584.0
+Catamarca,Antofagasta de la Sierra,12,0,1822.0
+Salta,La Candelaria,11,2,7182.0
+Salta,La Poma,11,1,1789.0
+La Rioja,Vinchina,11,0,2695.0
+Buenos Aires,Tordillo,10,1,2528.0
+Chubut,Gastre,10,0,1181.0
+Neuquén,Picún Leufú,10,0,5087.0
+Santa Cruz,Río Chico,9,2,6271.0
+Neuquén,Collón Curá,9,1,4832.0
+Corrientes,Berón de Astrada,9,0,2808.0
+Santa Cruz,Magallanes,9,0,12828.0
+Chubut,Telsen,8,2,1608.0
+Jujuy,San Antonio,8,1,6729.0
+Chubut,Paso de Indios,7,0,1882.0
+La Pampa,Chical Co,7,0,1461.0
+San Juan,Zonda,6,1,6674.0
+La Pampa,Chalileo,6,0,2868.0
+La Pampa,Curacó,6,0,1103.0
+La Rioja,General Lamadrid,6,0,1885.0
+San Juan,Ullum,6,0,6454.0
+La Pampa,Caleu Caleu,5,1,2611.0
+La Pampa,Limay Mahuida,4,0,413.0
+La Pampa,Lihuel Calel,3,1,428.0
+La Rioja,Sanagasta,3,1,2994.0
+Chubut,Florentino Ameghino,3,0,1782.0
+Chubut,Mártires,3,0,744.0
+Tierra del Fuego,Tolhuin,0,0,6027.0
